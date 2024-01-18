@@ -1,5 +1,1 @@
-board {
-  _id: string,
-  boardName: string,
-  status: string
-}
+[Board schema](https://github.com/Kozgor/React-Interactive-Learn/wiki/Board)
